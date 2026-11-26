@@ -1,15 +1,8 @@
 # student-profile
 classwork
-My Student Profile
-Full Name
-Your Full Name: mitchell
-Course of Study: 
-software engineering
-My Skills
-HTML
-CSS
-JavaScript
-Java
-Git and GitHub class
-My Career Goal
-My goal is to become a professional software engineer and make good apps.
+# Student Profile
+
+* Full Name: [Onwudinjo mitchell chisom]
+* Course of Study: [computer engineering]
+* Skills: [HTML, CSS, JavaScript, Git & GitHub]
+* Career Goal: [To become a full-stack software engineering building scalable web applications]
